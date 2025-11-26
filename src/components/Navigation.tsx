@@ -108,6 +108,7 @@ const Navigation = () => {
               ))}
               <div className="pt-2 px-4">
                 <Button
+                  onClick={() => navigate("/booking")}
                   size="sm"
                   className="w-full bg-gradient-accent text-primary-foreground hover:shadow-glow transition-all duration-300"
                 >
