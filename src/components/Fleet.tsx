@@ -101,8 +101,9 @@ const Fleet = () => {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">{aircraft.description}</p>
-                <Button 
-                  variant="outline" 
+                <Button
+                  onClick={() => navigate(`/aircraft/${aircraft.id}`)}
+                  variant="outline"
                   className="w-full border-primary/50 text-foreground hover:bg-primary/10 hover:border-primary"
                 >
                   View Aircraft
