@@ -16,6 +16,7 @@ const fleet = [
     capacity: "4-8",
     type: "passengers",
     description: "Perfect for urban transfers and scenic tours",
+    id: "executive-helicopters",
   },
   {
     name: "Cessna Caravan",
@@ -24,6 +25,7 @@ const fleet = [
     capacity: "9-14",
     type: "passengers",
     description: "Versatile turboprop for cargo and passengers",
+    id: "cessna-caravan",
   },
   {
     name: "Private Jets",
@@ -32,6 +34,7 @@ const fleet = [
     capacity: "6-12",
     type: "passengers",
     description: "Luxury business jets with premium amenities",
+    id: "private-jets",
   },
   {
     name: "Regional Jets",
@@ -40,6 +43,7 @@ const fleet = [
     capacity: "50-100",
     type: "passengers",
     description: "Efficient regional travel solutions",
+    id: "regional-jets",
   },
   {
     name: "Cargo Aircraft",
@@ -48,6 +52,7 @@ const fleet = [
     capacity: "18-20",
     type: "tons",
     description: "Heavy cargo and freight operations",
+    id: "cargo-aircraft",
   },
 ];
 
