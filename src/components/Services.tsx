@@ -37,7 +37,7 @@ const services = [
 
 const Services = () => {
   return (
-    <section className="py-20 bg-gradient-to-b from-background to-secondary/30">
+    <section id="services" className="py-20 bg-gradient-to-b from-background to-secondary/30">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
