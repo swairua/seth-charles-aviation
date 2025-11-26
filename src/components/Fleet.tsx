@@ -1,6 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Users, Package as Box } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import helicopterImg from "@/assets/helicopter.jpg";
 import caravanImg from "@/assets/caravan.jpg";
 import privateJetImg from "@/assets/private-jet.jpg";
@@ -15,6 +16,7 @@ const fleet = [
     capacity: "4-8",
     type: "passengers",
     description: "Perfect for urban transfers and scenic tours",
+    id: "executive-helicopters",
   },
   {
     name: "Cessna Caravan",
@@ -23,6 +25,7 @@ const fleet = [
     capacity: "9-14",
     type: "passengers",
     description: "Versatile turboprop for cargo and passengers",
+    id: "cessna-caravan",
   },
   {
     name: "Private Jets",
@@ -31,6 +34,7 @@ const fleet = [
     capacity: "6-12",
     type: "passengers",
     description: "Luxury business jets with premium amenities",
+    id: "private-jets",
   },
   {
     name: "Regional Jets",
@@ -39,6 +43,7 @@ const fleet = [
     capacity: "50-100",
     type: "passengers",
     description: "Efficient regional travel solutions",
+    id: "regional-jets",
   },
   {
     name: "Cargo Aircraft",
@@ -47,12 +52,15 @@ const fleet = [
     capacity: "18-20",
     type: "tons",
     description: "Heavy cargo and freight operations",
+    id: "cargo-aircraft",
   },
 ];
 
 const Fleet = () => {
+  const navigate = useNavigate();
+
   return (
-    <section className="py-20 bg-background">
+    <section id="fleet" className="py-20 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
@@ -93,8 +101,9 @@ const Fleet = () => {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">{aircraft.description}</p>
-                <Button 
-                  variant="outline" 
+                <Button
+                  onClick={() => navigate(`/aircraft/${aircraft.id}`)}
+                  variant="outline"
                   className="w-full border-primary/50 text-foreground hover:bg-primary/10 hover:border-primary"
                 >
                   View Aircraft

@@ -1,10 +1,13 @@
 import { Button } from "@/components/ui/button";
 import { Plane, MessageCircle } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import heroJet from "@/assets/hero-jet.jpg";
 
 const Hero = () => {
+  const navigate = useNavigate();
+
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
@@ -34,8 +37,9 @@ const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-            <Button 
-              size="lg" 
+            <Button
+              onClick={() => navigate("/booking")}
+              size="lg"
               className="group bg-gradient-accent text-primary-foreground hover:shadow-glow transition-all duration-300 hover:scale-105"
             >
               <Plane className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform" />
