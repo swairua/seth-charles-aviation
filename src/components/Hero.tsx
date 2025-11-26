@@ -4,6 +4,8 @@ import { useNavigate } from "react-router-dom";
 import heroJet from "@/assets/hero-jet.jpg";
 
 const Hero = () => {
+  const navigate = useNavigate();
+
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
