@@ -75,8 +75,9 @@ const Services = () => {
                   <CardDescription className="text-base mb-4">
                     {service.description}
                   </CardDescription>
-                  <Button 
-                    variant="ghost" 
+                  <Button
+                    onClick={() => navigate(`/service/${service.id}`)}
+                    variant="ghost"
                     className="text-primary hover:text-primary hover:bg-primary/10 p-0 h-auto font-semibold"
                   >
                     Learn more →
