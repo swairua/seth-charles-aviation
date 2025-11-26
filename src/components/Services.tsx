@@ -8,31 +8,37 @@ const services = [
     icon: Users,
     title: "VIP Charter Flights",
     description: "Luxury private jet travel for executives, celebrities, and dignitaries with personalized service.",
+    id: "vip-charter",
   },
   {
     icon: Package,
     title: "Cargo Flights",
     description: "Time-sensitive cargo delivery including specialized freight and high-value goods.",
+    id: "cargo",
   },
   {
     icon: Plane,
     title: "Helicopter Services",
     description: "Quick urban transfers, scenic tours, and access to remote locations.",
+    id: "helicopter",
   },
   {
     icon: Building2,
     title: "Corporate Charter",
     description: "Dedicated business aviation solutions for corporate teams and executives.",
+    id: "corporate",
   },
   {
     icon: Key,
     title: "Aircraft Leasing",
     description: "Flexible aircraft hire and leasing options for short-term or extended needs.",
+    id: "aircraft-leasing",
   },
   {
     icon: Globe,
     title: "Regional & International",
     description: "Seamless connections across Kenya, East Africa, and international destinations.",
+    id: "regional",
   },
 ];
 
