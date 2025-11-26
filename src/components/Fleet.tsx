@@ -1,6 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Users, Package as Box } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import helicopterImg from "@/assets/helicopter.jpg";
 import caravanImg from "@/assets/caravan.jpg";
 import privateJetImg from "@/assets/private-jet.jpg";
