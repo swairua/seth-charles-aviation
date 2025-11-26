@@ -69,6 +69,7 @@ const Navigation = () => {
           {/* CTA Button - Desktop */}
           <div className="hidden md:flex">
             <Button
+              onClick={() => navigate("/booking")}
               size="sm"
               className="bg-gradient-accent text-primary-foreground hover:shadow-glow transition-all duration-300 hover:scale-105"
             >
