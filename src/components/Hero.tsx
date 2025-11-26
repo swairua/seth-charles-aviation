@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Plane, MessageCircle } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import heroJet from "@/assets/hero-jet.jpg";
 
 const Hero = () => {
